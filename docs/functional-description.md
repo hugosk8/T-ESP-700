@@ -33,7 +33,7 @@ L’interface offre :
 → L’utilisateur peut compléter ou corriger facilement ses données.
 
 
-2. Gestion des données
+## 2. Gestion des données
 
 ### 2.1 Normalisation & nettoyage
 La plateforme prépare automatiquement les données pour les analyses.  
@@ -64,7 +64,7 @@ L’utilisateur peut :
 → La plateforme assure une traçabilité complète.
 
 
-3. Analyse & détection d’anomalies
+## 3. Analyse & détection d’anomalies
 
 ### 3.1 Modèle de comparaison
 L’utilisateur visualise immédiatement les écarts entre consommation réelle et profil normal.  
@@ -106,7 +106,7 @@ Permet au personnel technique :
 - De recalculer les profils après un nouvel import.
 
 
-4. Système de recommandations
+## 4. Système de recommandations
 
 ### 4.1 Explication des anomalies
 Pour chaque anomalie, l’utilisateur obtient :  
@@ -147,7 +147,7 @@ Chaque anomalie reçoit un score (faible → critique) basé sur :
 → L’utilisateur sait quelles anomalies traiter en priorité.
 
 
-5. Tableau de bord & visualisation
+## 5. Tableau de bord & visualisation
 
 ### 5.1 Vue globale
 Le dashboard offre :  
@@ -191,7 +191,7 @@ L’utilisateur peut exporter :
 - une synthèse mensuelle.
 
 
-6. Système d’alertes
+## 6. Système d’alertes
 
 ### 6.1 Définition
 L’utilisateur définit ses alertes personnelles :  
@@ -213,7 +213,7 @@ L’utilisateur consulte :
 - les détails et l’historique de chaque alerte.
 
 
-7. Interface utilisateur (SaaS)
+## 7. Interface utilisateur (SaaS)
 
 ### 7.1 Authentification
 L’utilisateur accède à la plateforme via :  
@@ -263,7 +263,7 @@ L’utilisateur configure :
 - les équipements critiques à surveiller.
 
 
-9. Sécurité & conformité
+## 9. Sécurité & conformité
 
 ### 9.1 Gestion des mots de passe
 Les mots de passe sont protégés par un hachage sécurisé.
@@ -284,7 +284,7 @@ Selon le rôle, certaines fonctionnalités sont accessibles ou non.
 Toutes les actions sensibles sont enregistrées pour assurer traçabilité et conformité.
 
 
-10. Infrastructure & monitoring
+## 10. Infrastructure & monitoring
 
 ### 10.1 Hébergement
 Le système est déployé automatiquement via un pipeline (CI/CD).
