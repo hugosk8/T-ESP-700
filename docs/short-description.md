@@ -1,0 +1,3 @@
+# Short description
+
+Nous développons un SaaS qui analyse en continu la consommation électrique des entreprises. Il agrège compteurs, horaires et météo pour construire un profil “normal”, détecter automatiquement les anomalies (pics, dérives, consommations nocturnes), estimer leur impact financier et proposer des recommandations concrètes afin de réduire les coûts et améliorer la performance énergétique.
